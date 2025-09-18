@@ -1,0 +1,15 @@
+<mat-sidenav-container class="container">
+  <!-- Barra lateral fixa com links de navegação -->
+  <mat-sidenav class="sidenav" mode="side" opened fixedInViewport="true" fixedTopGap="64">
+    <mat-nav-list class="nav-list">
+      <a mat-list-item routerLink="/home" routerLinkActive="active-link">
+        <i class="material-icons icon">home</i>
+        <span class="label">Início</span>
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+  <!-- Conteúdo principal da página -->
+  <mat-sidenav-content class="content">
+    <router-outlet></router-outlet>
+  </mat-sidenav-content>
+</mat-sidenav-container>
