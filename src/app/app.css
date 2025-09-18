@@ -1,0 +1,29 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header fixo no topo */
+app-header {
+  flex: 0 0 auto;
+}
+
+/* Container com nav + conteúdo */
+.layout {
+  flex: 1 1 auto;
+  display: flex;
+  overflow: hidden;
+}
+
+app-nav {
+  flex: 0 0 70px; /* largura fixa do nav */
+  height: 100%;
+}
+
+.content {
+  flex: 1 1 auto;
+  overflow-y: auto; /* só o conteúdo pode rolar */
+  background-color: #121212;
+  padding: 20px;
+}
